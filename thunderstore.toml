@@ -1,0 +1,37 @@
+[config]
+schemaVersion = "0.0.1"
+
+[package]
+namespace = "TheOneHyer"
+name = "FloorsAreRoofsContinued"
+versionNumber = "2.0.3"
+displayName = "Floors Are Roofs Continued"
+description = "Note: This is my update to bonesbro Floors Are Roofs mod with Ashland support.\n\nUpdates floor pieces to act as roofs (no rain wear) and adds support for Ashland prefabs."
+websiteUrl = "https://github.com/TheOneHyer/ValFloorsAreRoofs"
+containsNsfwContent = false
+
+
+[package.dependencies]
+denikson-BepInExPack_Valheim = "5.4.2333"
+ValheimModding-Jotunn = "2.29.2"
+
+[build]
+icon = "./icon.png"
+readme = "./thunderstore_package/README.txt"
+outdir = "./thunderstore_build"
+
+[[build.copy]]
+source = "./bin/Release"
+target = ""
+
+[[build.copy]]
+source = "./referencelibs"
+target = "referencelibs"
+
+[publish]
+repository = "https://thunderstore.io"
+communities = [ "valheim" ]
+[publish.categories]
+valheim = [ "tweaks", "utility" ]
+
+

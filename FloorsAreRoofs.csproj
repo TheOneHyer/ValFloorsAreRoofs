@@ -328,6 +328,7 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="packages.config" />
+    <None Include="tools\install_thunderstore_cli.ps1" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="thunderstore_package\description.txt" />

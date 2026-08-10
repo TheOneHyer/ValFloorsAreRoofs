@@ -1,0 +1,9 @@
+{
+  "namespace": "TheOneHyer",
+  "name": "FloorsAreRoofsContinued",
+  "description": "Note: This is my update to bonesbro Floors Are Roofs mod with Ashland support.\n\nUpdates floor pieces to act as roofs (no rain wear) and adds support for Ashland prefabs.",
+  "version_number": "2.0.2",
+  "dependencies": [],
+  "website_url": "https://github.com/TheOneHyer/ValFloorsAreRoofs",
+  "FullName": "TheOneHyer-FloorsAreRoofsContinued"
+}
