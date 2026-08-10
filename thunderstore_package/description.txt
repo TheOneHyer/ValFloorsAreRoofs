@@ -1,0 +1,15 @@
+Note: This is my update to bonesbro Floors Are Roofs mod with Ashland support.
+
+Floors Are Roofs Continued
+
+Short description:
+Updates floor pieces to act as roofs (no rain wear) and adds support for Ashland prefabs.
+
+Installation:
+Upload the provided zip to Thunderstore or extract the DLL into BepInEx/plugins on the target machine. Include referencelibs if needed.
+
+Changelog:
+- 2.0.2 release: Ashland prefab support and configuration updates.
+
+Credits:
+Original mod by bonesbro. Updated by TheOneHyer.
