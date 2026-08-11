@@ -67,7 +67,36 @@ namespace FloorsAreRoofs
 		private void PieceManager_OnPiecesRegistered()
 		{
 			Debug.Log("[floorsareroofs]: Triggered from PieceManager_OnPiecesRegistered");
+			LogAshwoodPrefabs();
 			PatchFloor();
+		}
+
+		private static void LogAshwoodPrefabs()
+		{
+			Debug.Log("[floorsareroofs]: Searching for ashwood/floor prefabs...");
+			if (ObjectDB.instance == null)
+			{
+				Debug.LogError("[floorsareroofs]: ObjectDB is null in LogAshwoodPrefabs");
+				return;
+			}
+			foreach (var go in ObjectDB.instance.m_items)
+			{
+				if (go == null) continue;
+				string name = go.name ?? "";
+				if (name.IndexOf("ash", System.StringComparison.OrdinalIgnoreCase) >= 0 ||
+					name.IndexOf("floor", System.StringComparison.OrdinalIgnoreCase) >= 0)
+				{
+					Debug.Log($"[floorsareroofs] Prefab: {name}");
+					var tr = go.transform;
+					for (int i = 0; i < tr.childCount; i++)
+					{
+						var c = tr.GetChild(i);
+						Debug.Log($"[floorsareroofs]   child: {c.name}  tag: {c.tag}");
+					}
+					var wn = go.GetComponent<WearNTear>();
+					Debug.Log($"[floorsareroofs]   Has WearNTear: {(wn != null)}");
+				}
+			}
 		}
 
 		private void OnDestroy()

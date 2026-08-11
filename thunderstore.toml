@@ -4,7 +4,7 @@ schemaVersion = "0.0.1"
 [package]
 namespace = "TheOneHyer"
 name = "FloorsAreRoofsContinued"
-versionNumber = "2.0.3"
+versionNumber = "2.0.4"
 displayName = "Floors Are Roofs Continued"
 description = "Note: This is my update to bonesbro Floors Are Roofs mod with Ashland support.\n\nUpdates floor pieces to act as roofs (no rain wear) and adds support for Ashland prefabs."
 websiteUrl = "https://github.com/TheOneHyer/ValFloorsAreRoofs"
