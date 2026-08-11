@@ -16,7 +16,7 @@ namespace FloorsAreRoofs
 		private const string PluginId = "bonesbro.val.floorsareroofs";
 		public const string Version = "2.0.2";
 		public const string ModName = "Floors Are Roofs";
-		private const string DefaultPrefabsConfigSetting = "wood_floor,wood_floor_1x1,piece_ashwood_floor_1x1,piece_ashwood_floor_2x2,piece_ashwood_floor_half,piece_grausten_floor_1x1,piece_grausten_floor_2x2,piece_flametal_floor_1x1,piece_flametal_floor_2x2";
+		private const string DefaultPrefabsConfigSetting = "wood_floor,wood_floor_1x1,piece_ashwood_floor_1x1,piece_ashwood_floor_2x2,piece_ashwood_floor_half,ashwood_floor_1x1,ashwood_floor_2x2,ashwood_deco_floor,piece_grausten_floor_1x1,piece_grausten_floor_2x2,piece_flametal_floor_1x1,piece_flametal_floor_2x2";
 		private const string DefaultHammersConfigSetting = "Hammer";
 		private const bool DefaultRainDamageConfigSetting = true;
 
